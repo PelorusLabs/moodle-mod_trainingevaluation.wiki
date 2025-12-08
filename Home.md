@@ -1,4 +1,4 @@
-Workplace Training is a Moodle activity module designed to facilitate workplace-based learning assessments and competency evaluations. It provides a structured framework for creating custom evaluation forms with multiple sections and various input types, enabling trainers and supervisors to assess student performance in real-world workplace settings.
+Training Evaluation is a Moodle activity module designed to facilitate workplace-based learning assessments and competency evaluations. It provides a structured framework for creating custom evaluation forms with multiple sections and various input types, enabling trainers and supervisors to assess student performance in real-world workplace settings.
 
 ## Customizable Evaluation Forms
 Section-based Organization: Create evaluation forms organized into logical sections for better structure and clarity
