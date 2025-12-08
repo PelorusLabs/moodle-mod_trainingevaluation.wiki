@@ -1,21 +1,21 @@
-The Workplace Training activity uses a flexible multi-level structure to organize evaluation forms:
+The Training Evaluation activity uses a flexible multi-level structure to organize evaluation forms:
   * **Sections**: Major groupings that organize the evaluation (e.g., "Professional Skills", "Technical Competencies")
   * **Subsections**: Sections can be nested within other sections to any depth, allowing for highly structured evaluations
   * **Items**: Individual questions, fields, or upload areas within each section that evaluators complete
 
-This guide explains how to create and manage sections, subsections, and items in your Workplace Training activity.
+This guide explains how to create and manage sections, subsections, and items in your Training Evaluation activity.
 
 ### Prerequisites
 
 To manage sections and items, you need:
-  * The capability 'mod/workplacetraining:manage' (typically assigned to teachers and managers)
-  * An existing Workplace Training activity in your course
+  * The capability 'mod/trainingevaluation:manage' (typically assigned to teachers and managers)
+  * An existing Training Evaluation activity in your course
 
 ## Part 1: Managing Sections and Subsections
 
 ### Accessing Section Management
 
-1. Navigate to your Workplace Training activity in your course
+1. Navigate to your Training Evaluation activity in your course
 2. Click on the "Edit sections" link or button
 3. You will see the sections & item edit page
 
